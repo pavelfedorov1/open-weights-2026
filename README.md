@@ -6,6 +6,47 @@ A dated snapshot of open-weight model releases in 2026: who released them, in wh
 - **Files:** `data/open_weights_2026.csv` and `.json` (171 releases of models with public weights on Hugging Face)
 - **Licence of this dataset:** CC BY 4.0. Please link to https://aialternative.dev when you use it.
 
+## At a glance
+
+### Maker country
+```mermaid
+pie showData title Releases by maker country (snapshot 2026-12-16)
+    "China" : 59
+    "Not sourced" : 57
+    "United States" : 46
+    "Canada" : 5
+    "France" : 4
+```
+
+### Licence
+```mermaid
+pie showData title Releases by licence
+    "apache-2.0" : 79
+    "mit" : 42
+    "other (custom licence)" : 34
+    "Creative Commons" : 9
+    "openmdw-1.1" : 4
+    "none stated" : 3
+```
+
+### Model kind
+```mermaid
+pie showData title Releases by kind
+    "llm" : 113
+    "asr" : 36
+    "video" : 11
+    "embedding" : 11
+```
+
+### Releases per month
+```mermaid
+xychart-beta
+    title "Open-weight releases per month, 2026"
+    x-axis [01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12]
+    y-axis "Releases" 0 --> 31
+    bar [7, 8, 13, 14, 7, 12, 12, 24, 14, 20, 26, 14]
+```
+
 ## Columns
 
 | column | meaning |
