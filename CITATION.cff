@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Open-weight AI model releases, 2026: makers, countries, licences and sizes"
+authors:
+  - name: "AI Alternative (aialternative.dev)"
+license: CC-BY-4.0
+repository-code: "https://github.com/pavelfedorov1/open-weights-2026"
+url: "https://aialternative.dev"
+date-released: "2026-12-16"
+keywords:
+  - "open weights"
+  - "LLM"
+  - "AI models"
+  - "Hugging Face"
+  - "licences"
+  - "dataset"
