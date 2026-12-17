@@ -1,5 +1,7 @@
 # Open-weight model releases, 2026
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25331307.svg)](https://doi.org/10.5281/zenodo.25331307)
+
 A dated snapshot of open-weight model releases in 2026: who released them, in which country, under which licence.
 
 - **Snapshot date:** 2026-12-16
