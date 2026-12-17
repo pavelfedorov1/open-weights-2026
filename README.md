@@ -69,4 +69,8 @@ xychart-beta
 
 Built by [AI Alternative](https://aialternative.dev), a directory of open and closed AI models with sourced benchmarks and prices.
 
+Related: [qmetrics.net](https://qmetrics.net) lists open-source alternatives to paid software (apps and services, not models), and
+publishes the companion datasets [open-source-stacks](https://github.com/pavelfedorov1/open-source-stacks) and
+[open-source-ai-agent-files](https://github.com/pavelfedorov1/open-source-ai-agent-files).
+
 Licence: [CC BY 4.0](LICENSE).
